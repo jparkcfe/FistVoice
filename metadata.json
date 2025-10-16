@@ -1,0 +1,8 @@
+{
+  "name": "Real-time Autotune with Hand Tracking",
+  "description": "An interactive audio system that uses webcam hand gestures to control a real-time autotune effect on your voice. A closed fist activates the effect, while an open hand outputs the original voice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
